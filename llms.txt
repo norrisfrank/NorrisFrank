@@ -1,0 +1,48 @@
+# Norris Frank Meyo — Backend Engineering, Fintech & Security Systems
+
+> Backend-focused Software Engineer based in Nairobi, Kenya, available globally for Technical Audits, Custom Project Builds, Monthly Engineering Retainers, and Enterprise Architecture.
+
+- Website: https://norrisfrank.onrender.com/
+- Services & Rates: https://norrisfrank.onrender.com/#payment-engagements
+- Projects: https://norrisfrank.onrender.com/projects.html
+- GitHub: https://github.com/norrisfrank
+- Email: norrisfrankmeyo@gmail.com
+- Phone / WhatsApp: +254 757 494 163
+- CV (PDF): https://norrisfrank.onrender.com/Norris%20Frank%20Prf%20CV.pdf
+
+## Primary Engineering Services & Pricing
+
+Payments are accepted via **Card (USD)** and **M-Pesa STK Push (KES)**.
+
+### 1. Technical Audit (Advisory)
+- Rate: $20/hr USD (KES 2,600/hr)
+- Scope: Deep dive into existing architecture to identify bottlenecks, security flaws, or scaling issues.
+- Deliverables: Codebase Review, Database Schema Analysis, API Performance Profiling, Detailed Action Report.
+
+### 2. Project Build (Most Popular)
+- Rate: Custom quote (USD / KES)
+- Scope: End-to-end development of a backend service, REST API, or payment integration.
+- Deliverables: Custom Architecture Design, M-Pesa & Card Integration, Automated Testing Suite, CI/CD Pipeline Setup.
+
+### 3. Retainer (Ongoing)
+- Rate: $100/mo USD (KES 13,000/mo)
+- Scope: Dedicated monthly capacity for feature development, maintenance, and system optimization.
+- Deliverables: Dedicated Monthly Support, Priority Bug Fixes, Continuous Refactoring, Weekly Sync Calls.
+
+### 4. Enterprise (Scale)
+- Rate: Custom quote (USD / KES)
+- Scope: Full system rewrites, legacy migrations, or high-availability infrastructure design for large teams.
+- Deliverables: Microservices Migration, Multi-Region Cloud Setup, Compliance Implementation, Developer Team Mentoring.
+
+## Core Technical Stack
+- Backend & APIs: Node.js, Express.js, Python, REST Architecture, Layered Middleware
+- Databases: PostgreSQL, MySQL, Normalized Relational Schemas
+- Fintech & Payments: Safaricom Daraja M-Pesa STK Push, Card Checkout Pipelines, Webhook Signature Verification, Idempotent Transaction Workflows
+- Security & Graphics: JWT (Access/Refresh), RBAC, OSINT Tooling, WebGPU / WGSL Compute & Render Pipelines
+
+## Selected Projects
+- [Sirenia (Flagship)](https://norrisfrank.onrender.com/project-sirenia.html): Real-time procedural 3D WebGPU underwater simulation in ~96 KB with WGSL shaders and Web Audio synthesis.
+- [NORRY GHOSTY](https://norrisfrank.onrender.com/project-norryghosty.html): Open-source intelligence (OSINT) querying and domain registry analysis platform.
+- [Press'dPretty](https://norrisfrank.onrender.com/project-pressdpretty.html): Custom e-commerce storefront and normalized PostgreSQL product sizing backend.
+- [Titan Cargo](https://norrisfrank.onrender.com/project-titancargo.html): Logistics & cargo distribution backend with JWT RBAC and live shipment state tracking.
+- [Momo Combos](https://norrisfrank.onrender.com/project-momocombos.html) & [Momo Exclusive](https://norrisfrank.onrender.com/project-momoexclusive.html): Dual-platform commerce collective with M-Pesa STK Push, card payments, and atomic inventory locking.

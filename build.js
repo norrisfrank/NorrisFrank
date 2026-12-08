@@ -6,6 +6,14 @@ const baseHtml = `<!DOCTYPE html>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>{{TITLE}} | Norris Frank</title>
+<meta name="description" content="{{META_DESC}}"/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://norrisfrank.onrender.com/project-{{ID}}.html"/>
+<meta property="og:type" content="article"/>
+<meta property="og:title" content="{{TITLE}} | Norris Frank"/>
+<meta property="og:description" content="{{META_DESC}}"/>
+<meta property="og:url" content="https://norrisfrank.onrender.com/project-{{ID}}.html"/>
+<meta property="og:image" content="https://norrisfrank.onrender.com/{{OG_IMG}}"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -329,8 +337,14 @@ const projects = [
 ];
 
 projects.forEach(p => {
+  const plainDesc = p.desc.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  const metaDesc = (plainDesc.length > 155 ? plainDesc.slice(0, 152) + '...' : plainDesc).replace(/"/g, '&quot;');
+  const ogImg = encodeURI(p.img1);
   let html = baseHtml
+    .replace(/\{\{ID\}\}/g, p.id)
     .replace(/\{\{TITLE\}\}/g, p.title)
+    .replace(/\{\{META_DESC\}\}/g, metaDesc)
+    .replace(/\{\{OG_IMG\}\}/g, ogImg)
     .replace(/\{\{META1\}\}/g, p.meta1)
     .replace(/\{\{META2\}\}/g, p.meta2)
     .replace(/\{\{DESC\}\}/g, p.desc)
